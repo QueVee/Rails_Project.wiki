@@ -1,0 +1,2 @@
+**2/2/2015** Week five, day 1
+I am having a difficult time keeping up.  It took me awhile just to get to this point and setting up the WIP.  I seem to learn at a much slower pace and I find I am usually several steps behind.
